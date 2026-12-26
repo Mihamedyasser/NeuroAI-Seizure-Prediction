@@ -1,1 +1,1 @@
-
+"""NeuroAI: EEG seizure detection."""
